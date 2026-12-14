@@ -1,0 +1,1 @@
+[{"command":"claude -p \"$WF3_PROMPT\"","name":"claude"},{"command":"codex exec \"$WF3_PROMPT\"","name":"codex"},{"command":"opencode run \"$WF3_PROMPT\"","name":"opencode"}]
