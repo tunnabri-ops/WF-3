@@ -1,0 +1,19 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Configure git identity for worktree tests
+        run: |
+          git config --global user.email "ci@wf3.local"
+          git config --global user.name "WF-3 CI"
+      - run: npm test
